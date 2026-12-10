@@ -1,10 +1,8 @@
 # Project CSA - Official Issue Reporting Github
 
-Welcome to the official issue tracker for **Project CSA (Crooked Streets Of Anarchy)**, developed by **CSA Studios**. 
+Welcome to the official issue tracker for **Project CSA (Crooked Streets Of Anarchy)**, developed by **CSA Studios**.
 
 > **Note:** This repository does not host the game's source code. It is strictly dedicated to tracking bugs, performance issues, and gameplay feedback.
-
----
 
 ## How to Report a Bug
 
