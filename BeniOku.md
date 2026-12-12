@@ -13,7 +13,6 @@ Yeni bir kayıt açmadan önce hatanın daha önce bildirilip bildirilmediğini 
 - **Oyun Sürümü:** (Örn: `v0.0.1.4`)
 - **Oyun Modu ve Harita:** (Örn: Apocalypse)
 - **Açıklama:** Ne olduğunun net ve kısa bir özeti.
-- **Beklenen Davranış:** Bunun yerine ne olmasını beklediğiniz.
 - **Sistem Özellikleri (İsteğe bağlı, FPS/Çökme sorunlarında gerekli):** Ekran kartı, işlemci, RAM ve işletim sistemi.
 - **Medya:** Ekran görüntüleri, video kayıtları veya çökme günlükleri (`.log` / `.dmp` dosyaları) çok yardımcı olur.
 
