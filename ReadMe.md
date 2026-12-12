@@ -11,7 +11,6 @@ Before opening a new issue, please check the **[Issues](../../issues)** tab to s
 * **Game Version:** (e.g., `v0.0.1.4`)
 * **Game Mode & Map:** (e.g., Apocalypse)
 * **Description:** A clear and concise explanation of what happened.
-* **Expected Behavior:** What you expected to happen instead.
 * **System Specs (Optional, required for FPS/Crash issues):** GPU, CPU, RAM, and OS.
 * **Media:** Screenshots, video clips, or crash logs (`.log` / `.dmp` files) are super helpful.
 
