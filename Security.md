@@ -10,4 +10,4 @@ Please include:
 - A brief description of the issue
 - Screenshots or short video clips (if available)
 
-For regular gameplay bugs, glitches, or crashes, please use the **Issues** tab.
+For regular gameplay bugs, glitches, or crashes, please use the **[Issues](../../issues)** tab.
